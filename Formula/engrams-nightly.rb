@@ -2,26 +2,26 @@
 class EngramsNightly < Formula
   desc "CLI and terminal client for engrams sessions"
   homepage "https://github.com/cortexapps/engrams"
-  version "0.14.0-rc.20"
+  version "0.14.0-rc.21"
   license "AGPL-3.0-only"
 
   conflicts_with "engrams", because: "both install the engrams binary"
 
   on_macos do
     on_arm do
-      url "https://github.com/cortexapps/engrams/releases/download/v0.14.0-rc.20/engrams-darwin-arm64"
-      sha256 "2b23709fee0c18b7406daa29cea89b513ff32575e3da3e4515422032f5fa6073"
+      url "https://github.com/cortexapps/engrams/releases/download/v0.14.0-rc.21/engrams-darwin-arm64"
+      sha256 "1657a7f7e6e53d3f3b7aa3fd3afcef38da24c5c9951d8f45afa1c0d77a6e3ea7"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cortexapps/engrams/releases/download/v0.14.0-rc.20/engrams-linux-x64"
-      sha256 "5c69cd6bde6b358bdb90287ae8344bf64a8a1f0ab450d85165b8e6c5697d45e5"
+      url "https://github.com/cortexapps/engrams/releases/download/v0.14.0-rc.21/engrams-linux-x64"
+      sha256 "92341b2c349fb0db9e7cfd5610fc0908f86e6cd3efba1830824ed493c73ef066"
     end
     on_arm do
-      url "https://github.com/cortexapps/engrams/releases/download/v0.14.0-rc.20/engrams-linux-arm64"
-      sha256 "07493739e449f889be51258aee39525252674b0a7ea375bca8a05aedfd3c2744"
+      url "https://github.com/cortexapps/engrams/releases/download/v0.14.0-rc.21/engrams-linux-arm64"
+      sha256 "768497ce131327831c0cb4c0c5e86b641cd979afcfb938f9cf923154d3a0477b"
     end
   end
 
